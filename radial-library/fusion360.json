@@ -1,0 +1,41 @@
+{
+  "format": 1,
+  "softwareId": 33,
+  "name": "Fusion 360",
+  "actions": [
+    { "index": 0, "name": "Extrude", "keycode": 8 },
+    { "index": 1, "name": "Press Pull", "keycode": 20 },
+    { "index": 2, "name": "Fillet", "keycode": 9 },
+    { "index": 3, "name": "Hole", "keycode": 11 },
+    { "index": 4, "name": "Line", "keycode": 15 },
+    { "index": 5, "name": "Rectangle", "keycode": 21 },
+    { "index": 6, "name": "Circle", "keycode": 6 },
+    { "index": 7, "name": "Sketch Dimension", "keycode": 7 },
+    { "index": 8, "name": "Trim", "keycode": 23 },
+    { "index": 9, "name": "Offset", "keycode": 18 },
+    { "index": 10, "name": "Move/Copy", "keycode": 16 },
+    { "index": 11, "name": "Measure", "keycode": 12 },
+    { "index": 12, "name": "Joint", "keycode": 13 },
+    { "index": 13, "name": "Appearance", "keycode": 4 },
+    { "index": 14, "name": "Construction", "keycode": 27 },
+    { "index": 15, "name": "Project", "keycode": 19 },
+    { "index": 16, "name": "Shortcuts Box", "keycode": 22 },
+    { "index": 17, "name": "Toggle Visibility", "keycode": 25 },
+    { "index": 18, "name": "Delete", "keycode": 76 }
+  ],
+  "presets": [
+    {
+      "name": "Modelling",
+      "rings": [
+        { "rotation": 0, "slots": [0, 1, 2, 3, 10, 12, 11, 13] }
+      ]
+    },
+    {
+      "name": "Sketching",
+      "rings": [
+        { "rotation": 0, "slots": [4, 5, 6, 7, 8, 9] },
+        { "rotation": 1, "slots": [15, 14, 0, 16, 17, 18, null, null] }
+      ]
+    }
+  ]
+}
